@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <title>Police Hiring</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="rank-modal" id="rank-modal" style="display: none;">
+        <div class="rank-modal-inner">
+            <div class="rank-modal-header">
+                <div class="rank-title">
+                    <span>Police Recruitment</span>
+                </div>
+                <div class="rank-close" id="btn-close">
+                    ✕
+                </div>
+            </div>
+
+            <div class="rank-list" id="rank-list">
+            </div>
+
+            <div style="padding: 1vh 1.2vh; border-top: 0.1vh solid rgba(255,255,255,0.06);">
+                <label style="font-size:1.25vh; color:rgba(230,230,230,0.8); margin-bottom:0.4vh; display:block;">
+                    ID
+                </label>
+                <input id="player-id" type="number" placeholder="Id" style="width:100%; height:3.2vh; background:#181818; border-radius:0.5vh; border:0.11vh solid rgba(255,255,255,0.12); color:#f1f1f1; padding:0 0.8vh; font-size:1.4vh; margin-bottom:0.8vh;">
+
+                <button id="btn-hire" class="btn btn-main empdetail-fullbtn" style="width:100%; justify-content:center;">
+                    Recruitment
+                </button>
+
+                <div id="error-text" style="margin-top:0.4vh; font-size:1.2vh; color:#ff7d7d; display:none;">
+                   Ensure that you correctly select the electronic inclusion and entry options.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
